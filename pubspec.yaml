@@ -1,0 +1,44 @@
+name: tokat_belediyesi
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  carousel_slider: ^5.0.0
+  http: ^1.3.0
+  html: ^0.15.4
+  image_picker: ^1.0.4
+  intl: ^0.19.0
+
+  # Firebase paketleri
+  firebase_auth: ^4.17.4
+  firebase_core: ^2.7.0
+  cloud_firestore: ^4.7.1
+  firebase_database: ^10.1.4
+  firebase_storage: ^11.2.3
+  firebase_messaging: ^14.6.7
+  geolocator: ^10.1.0
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/gezilecek_yerler.json
+    - assets/logo.png
